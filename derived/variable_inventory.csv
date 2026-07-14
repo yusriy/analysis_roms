@@ -1,0 +1,102 @@
+variable,dimensions,shape,grid,long_name,units
+ntimes,,,,number of long time-steps,
+ndtfast,,,,number of short time-steps,
+dt,,,,size of long time-steps,second
+dtfast,,,,size of short time-steps,second
+dstart,,,,time stamp assigned to model initilization,
+nHIS,,,,number of time-steps between history records,
+ndefHIS,,,,number of time-steps between the creation of history files,
+nRST,,,,number of time-steps between restart records,
+ntsAVG,,,,starting time-step for accumulation of time-averaged fields,
+nAVG,,,,number of time-steps between time-averaged records,
+ndefAVG,,,,number of time-steps between the creation of average files,
+Falpha,,,,Power-law shape barotropic filter parameter,
+Fbeta,,,,Power-law shape barotropic filter parameter,
+Fgamma,,,,Power-law shape barotropic filter parameter,
+nl_tnu2,tracer,2,,nonlinear model Laplacian mixing coefficient for tracers,meter2 second-1
+nl_visc2,,,,nonlinear model Laplacian mixing coefficient for momentum,meter2 second-1
+LuvSponge,,,,horizontal viscosity sponge activation switch,
+LtracerSponge,tracer,2,,horizontal diffusivity sponge activation switch,
+Akt_bak,tracer,2,,background vertical mixing coefficient for tracers,meter2 second-1
+Akv_bak,,,,background vertical mixing coefficient for momentum,meter2 second-1
+Akk_bak,,,,background vertical mixing coefficient for turbulent energy,meter2 second-1
+Akp_bak,,,,background vertical mixing coefficient for length scale,meter2 second-1
+rdrg,,,,linear drag coefficient,meter second-1
+rdrg2,,,,quadratic drag coefficient,
+Zob,,,,bottom roughness,meter
+Zos,,,,surface roughness,meter
+gls_p,,,,stability exponent,
+gls_m,,,,turbulent kinetic energy exponent,
+gls_n,,,,turbulent length scale exponent,
+gls_cmu0,,,,stability coefficient,
+gls_c1,,,,shear production coefficient,
+gls_c2,,,,dissipation coefficient,
+gls_c3m,,,,buoyancy production coefficient (minus),
+gls_c3p,,,,buoyancy production coefficient (plus),
+gls_sigk,,,,constant Schmidt number for TKE,
+gls_sigp,,,,constant Schmidt number for PSI,
+gls_Kmin,,,,minimum value of specific turbulent kinetic energy,
+gls_Pmin,,,,minimum Value of dissipation,
+Charnok_alpha,,,,Charnock factor for surface roughness,
+Zos_hsig_alpha,,,,wave amplitude factor for surface roughness,
+sz_alpha,,,,surface flux from wave dissipation,
+CrgBan_cw,,,,surface flux due to Craig and Banner wave breaking,
+Znudg,,,,free-surface nudging/relaxation inverse time scale,day-1
+M2nudg,,,,2D momentum nudging/relaxation inverse time scale,day-1
+M3nudg,,,,3D momentum nudging/relaxation inverse time scale,day-1
+Tnudg,tracer,2,,Tracers nudging/relaxation inverse time scale,day-1
+FSobc_in,boundary,4,,"free-surface inflow, nudging inverse time scale",second-1
+FSobc_out,boundary,4,,"free-surface outflow, nudging inverse time scale",second-1
+M2obc_in,boundary,4,,"2D momentum inflow, nudging inverse time scale",second-1
+M2obc_out,boundary,4,,"2D momentum outflow, nudging inverse time scale",second-1
+Tobc_in,"boundary, tracer",4 x 2,,"tracers inflow, nudging inverse time scale",second-1
+Tobc_out,"boundary, tracer",4 x 2,,"tracers outflow, nudging inverse time scale",second-1
+M3obc_in,boundary,4,,"3D momentum inflow, nudging inverse time scale",second-1
+M3obc_out,boundary,4,,"3D momentum outflow, nudging inverse time scale",second-1
+rho0,,,,mean density used in Boussinesq approximation,kilogram meter-3
+gamma2,,,,slipperiness parameter,
+LuvSrc,,,,momentum point sources and sink activation switch,
+LwSrc,,,,mass point sources and sink activation switch,
+LtracerSrc,tracer,2,,tracer point sources and sink activation switch,
+LsshCLM,,,,sea surface height climatology processing switch,
+Lm2CLM,,,,2D momentum climatology processing switch,
+Lm3CLM,,,,3D momentum climatology processing switch,
+LtracerCLM,tracer,2,,tracer climatology processing switch,
+LnudgeM2CLM,,,,2D momentum climatology nudging activation switch,
+LnudgeM3CLM,,,,3D momentum climatology nudging activation switch,
+LnudgeTCLM,tracer,2,,tracer climatology nudging activation switch,
+spherical,,,,grid type logical switch,
+xl,,,,domain length in the XI-direction,meter
+el,,,,domain length in the ETA-direction,meter
+Vtransform,,,,vertical terrain-following transformation equation,
+Vstretching,,,,vertical terrain-following stretching function,
+theta_s,,,,S-coordinate surface control parameter,
+theta_b,,,,S-coordinate bottom control parameter,
+Tcline,,,,S-coordinate surface/bottom layer width,meter
+hc,,,,"S-coordinate parameter, critical depth",meter
+grid,,,,,
+Cs_r,s_rho,15,,S-coordinate stretching curves at RHO-points,
+Cs_w,s_w,16,,S-coordinate stretching curves at W-points,
+h,"eta_rho, xi_rho",40 x 20,rho,time-independent bathymetry,meter
+f,"eta_rho, xi_rho",40 x 20,rho,Coriolis parameter,second-1
+pm,"eta_rho, xi_rho",40 x 20,rho,curvilinear coordinate metric in XI,meter-1
+pn,"eta_rho, xi_rho",40 x 20,rho,curvilinear coordinate metric in ETA,meter-1
+angle,"eta_rho, xi_rho",40 x 20,rho,angle between XI-axis and EAST,radians
+mask_rho,"eta_rho, xi_rho",40 x 20,rho,mask on RHO-points,
+mask_u,"eta_u, xi_u",40 x 19,u,mask on U-points,
+mask_v,"eta_v, xi_v",39 x 20,v,mask on V-points,
+mask_psi,"eta_psi, xi_psi",39 x 19,psi,mask on PSI-points,
+wetdry_mask_psi,"ocean_time, eta_psi, xi_psi",742 x 39 x 19,psi,wet/dry mask on PSI-points,
+wetdry_mask_rho,"ocean_time, eta_rho, xi_rho",742 x 40 x 20,rho,wet/dry mask on RHO-points,
+wetdry_mask_u,"ocean_time, eta_u, xi_u",742 x 40 x 19,u,wet/dry mask on U-points,
+wetdry_mask_v,"ocean_time, eta_v, xi_v",742 x 39 x 20,v,wet/dry mask on V-points,
+zeta,"ocean_time, eta_rho, xi_rho",742 x 40 x 20,rho,free-surface,meter
+ubar,"ocean_time, eta_u, xi_u",742 x 40 x 19,u,vertically integrated u-momentum component,meter second-1
+vbar,"ocean_time, eta_v, xi_v",742 x 39 x 20,v,vertically integrated v-momentum component,meter second-1
+u,"ocean_time, s_rho, eta_u, xi_u",742 x 15 x 40 x 19,u,u-momentum component,meter second-1
+v,"ocean_time, s_rho, eta_v, xi_v",742 x 15 x 39 x 20,v,v-momentum component,meter second-1
+w,"ocean_time, s_w, eta_rho, xi_rho",742 x 16 x 40 x 20,rho,vertical momentum component,meter second-1
+omega,"ocean_time, s_w, eta_rho, xi_rho",742 x 16 x 40 x 20,rho,S-coordinate vertical momentum component,meter second-1
+temp,"ocean_time, s_rho, eta_rho, xi_rho",742 x 15 x 40 x 20,rho,potential temperature,Celsius
+salt,"ocean_time, s_rho, eta_rho, xi_rho",742 x 15 x 40 x 20,rho,salinity,
+rho,"ocean_time, s_rho, eta_rho, xi_rho",742 x 15 x 40 x 20,rho,density anomaly,kilogram meter-3

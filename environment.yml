@@ -1,0 +1,17 @@
+name: roms_analysis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - xarray
+  - netcdf4
+  - h5netcdf
+  - matplotlib
+  - ipykernel
+  - jupyterlab
+  - nbformat
+  - pillow
+  - ffmpeg
+

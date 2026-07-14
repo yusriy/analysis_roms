@@ -1,0 +1,13 @@
+,value
+time_name,ocean_time
+records,742
+start,2024-01-01 00:00:00
+end,2024-01-31 21:00:00
+median_interval,0 days 01:00:00
+longitude_min,100.30335712871906
+longitude_max,100.38753982471732
+latitude_min,5.419280263196985
+latitude_max,5.499568854907574
+wet_rho_cells,701
+minimum_depth_m,2.0
+maximum_depth_m,8.558533515959798
